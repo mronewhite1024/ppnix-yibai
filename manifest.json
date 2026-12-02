@@ -1,0 +1,20 @@
+{
+  "id": "ppnix",
+  "name": "PPnix",
+  "version": "1.0.0",
+  "description": "PPnix 影视站源，支持分类、搜索、详情与 HLS 播放。",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "hosts": [
+    "ppnix.com",
+    "www.ppnix.com",
+    "ipfs.ppnix.com",
+    "img.meituan.net",
+    "imgfs.oppo.cn"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://www.ppnix.com"
+}
